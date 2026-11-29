@@ -21,8 +21,11 @@
       <div class="col-12">
         <div class="card">
           <div class="card-header">
-            <h3 class="card-title">Products List</h3>
-          </div>
+  <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#createProductModal">
+    <i class="bi bi-plus-circle me-1" aria-hidden="true"></i>
+    PRODUCT
+  </button>
+</div>
           <!-- /.card-header -->
           <div class="card-body">
             <div class="d-flex justify-content-between align-items-center mb-3">
@@ -55,7 +58,9 @@
   </div>
 </div>
 @endsection
-
+@section('modal')
+@include('products.modal')
+@endsection
 @push('script')
 <script src="https://cdn.jsdelivr.net/npm/tabulator-tables@6.6.1/dist/js/tabulator.min.js" crossorigin="anonymous"></script>
 <script>
