@@ -1,4 +1,4 @@
- <!--begin::Header-->
+<!--begin::Header-->
       <nav class="app-header navbar navbar-expand bg-body">
         <!--begin::Container-->
         <div class="container-fluid">
@@ -193,8 +193,6 @@
             <!--end::Notifications Dropdown Menu-->
 
             <!--begin::Language Menu-->
-            <!-- Markup only: swapping the locale is the application's job. The docs
-           Recipes page shows how to wire this to a real locale switch. -->
             <li class="nav-item dropdown">
               <a
                 class="nav-link"
@@ -427,9 +425,15 @@
                 </ul>
               </li>
               <li class="nav-item">
-                <a href="./starter.html" class="nav-link active">
+                <a href="./starter.html" class="nav-link">
                   <i class="nav-icon bi bi-file-earmark"></i>
                   <p>Starter Page</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="{{ url('products') }}" class="nav-link">
+                  <i class="nav-icon bi bi-circle"></i>
+                  <p>Products</p>
                 </a>
               </li>
               <li class="nav-item">
